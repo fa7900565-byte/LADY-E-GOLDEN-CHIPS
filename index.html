@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1c0d05">
+<title>LADY E'S Golden Chips | Crispy. Golden. Irresistible.</title>
+<meta name="description" content="Machine-sliced, small-batch potato chips with a golden crunch you can hear across the room.">
+<script>document.documentElement.className += ' js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c0d05;--brown:#3B1F0E;--gold:#F6B21B;--amber:#E8890C;--cream:#FFF8E7;--butter:#FFE9A8;--red:#C8321F;--muted:#7a5a3f;
+--block:"Bowlby One",Impact,"Arial Black",sans-serif;--sans:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--brown);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+h2,h3{font-family:var(--block);font-weight:400;line-height:1.1}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+section{padding:clamp(56px,9vw,100px) 0}
+.kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;font-weight:600;color:var(--red)}
+.title{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0 12px}
+.lead{color:var(--muted);max-width:560px}.center{text-align:center}.center .lead{margin:0 auto}
+.btn{display:inline-block;border:0;border-radius:999px;padding:14px 30px;background:linear-gradient(135deg,#FFD66B,var(--gold) 45%,var(--amber));color:var(--ink);font-weight:600;box-shadow:0 8px 22px rgba(232,137,12,.4);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn.ghost{background:transparent;border:2px solid var(--cream);color:var(--cream);box-shadow:none}
+.btn.sm{padding:9px 16px;font-size:.85rem}
+.pulse{animation:pulse 2s infinite}
+#bar{position:fixed;top:0;left:0;right:0;height:5px;z-index:80;background:linear-gradient(90deg,var(--gold),var(--red));transform-origin:left;transform:scaleX(0)}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(4vw,16px);background:rgba(28,13,5,.82);backdrop-filter:blur(10px);color:var(--cream)}
+.brand{font-family:var(--block);font-size:1.1rem}.brand span{color:var(--gold)}
+.nav nav{display:flex;gap:26px;font-weight:500;font-size:.95rem}.nav nav a:hover{color:var(--gold)}
+.cart-btn{border:0;border-radius:999px;padding:10px 18px;background:var(--gold);color:var(--ink);font-weight:600}
+.cart-btn b{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:6px;border-radius:99px;background:var(--ink);color:var(--gold);font-size:.8rem}
+.cart-btn.pop{animation:pop .3s ease}
+
+/* Hero */
+.hero{position:relative;min-height:calc(100vh - 56px);display:grid;place-items:center;text-align:center;overflow:hidden;color:var(--cream);
+background:radial-gradient(ellipse at 50% 38%,rgba(246,178,27,.38),transparent 62%),linear-gradient(180deg,var(--ink),var(--brown))}
+.rain{position:absolute;inset:0;pointer-events:none}
+.rc{position:absolute;top:-90px;opacity:.55;animation:fall linear infinite;filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}
+.hwrap{position:relative;z-index:1;padding:50px 12px 70px}
+.pill{display:inline-block;padding:8px 18px;border:1px solid rgba(246,178,27,.5);border-radius:99px;background:rgba(246,178,27,.1);color:var(--gold);font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+h1{margin:20px 0 6px;font-weight:400}
+.l1{display:flex;justify-content:center}
+.l1 i{font-style:normal;font-family:var(--block);font-size:clamp(2.8rem,12.5vw,10rem);line-height:1.05;
+background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.95) 50%,transparent 65%) -30% 0/250% 100% no-repeat,linear-gradient(180deg,#FFF6C2 0%,#F6B21B 48%,#D9820A 100%);
+-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px #5a2f08;
+filter:drop-shadow(0 4px 0 #8a4b08) drop-shadow(0 9px 0 #5a2f08) drop-shadow(0 22px 16px rgba(0,0,0,.55));
+animation:drop .9s cubic-bezier(.2,1.5,.4,1) both,shine 3.4s ease-in-out infinite;animation-delay:calc(var(--i)*.09s),calc(var(--i)*.12s + 1.5s)}
+.l1 .sp{width:.32em}
+.l2{display:block;font-family:var(--block);font-size:clamp(1.4rem,6vw,3.6rem);letter-spacing:.07em;
+background:linear-gradient(90deg,var(--cream),var(--gold),var(--cream)) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+filter:drop-shadow(0 4px 0 #5a2f08);animation:flow 5s linear infinite}
+.hero p{max-width:520px;margin:20px auto 28px;color:rgba(255,248,231,.82);font-size:1.08rem}
+.cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.badge{position:absolute;right:5%;bottom:9%;z-index:1;width:116px;height:116px;display:grid;place-items:center;text-align:center;border-radius:50%;background:var(--red);color:#fff;font-family:var(--block);font-size:.85rem;line-height:1.2;animation:bob 4s ease-in-out infinite}
+.badge::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:3px dashed var(--gold);animation:spin 14s linear infinite}
+
+/* Marquee */
+.mq{position:relative;z-index:2;margin:-18px -12px 0;padding:16px 0;background:var(--gold);color:var(--ink);font-family:var(--block);font-size:1.3rem;white-space:nowrap;overflow:hidden;transform:rotate(-1.4deg);box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.mq div{display:inline-block;animation:mq 26s linear infinite}
+
+/* Stats */
+.stats{background:var(--brown);color:var(--cream);padding:70px 0 50px}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-family:var(--block);font-weight:400;font-size:clamp(2.4rem,7vw,4.6rem);color:var(--gold);text-shadow:0 4px 0 #5a2f08}
+.stats span{font-size:.9rem;opacity:.85}
+
+/* Products */
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:44px}
+.card{background:#fff;border-radius:24px;padding:18px;box-shadow:0 10px 30px rgba(59,31,14,.1);transition:box-shadow .2s ease}
+.card:hover{box-shadow:0 22px 44px rgba(59,31,14,.22)}
+.card h3{font-size:1.2rem;margin:16px 0 4px}.card p{color:var(--muted);font-size:.92rem}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+.price{font-family:var(--block);font-size:1.4rem;color:var(--red)}
+.bag{position:relative;aspect-ratio:4/4.4;border-radius:16px;display:grid;place-items:center;overflow:hidden;background:linear-gradient(160deg,var(--c1),var(--c2))}
+.bag::before,.bag::after{content:"";position:absolute;left:0;right:0;height:18px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 4px,transparent 4px 9px)}
+.bag::before{top:0}.bag::after{bottom:0}
+.label{width:72%;padding:16px 10px;border-radius:50%/40%;text-align:center;background:var(--cream);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.label small{display:block;font-family:var(--block);color:var(--red);font-size:.95rem}
+.label svg{width:54px;color:var(--chip);filter:drop-shadow(0 3px 3px rgba(0,0,0,.25));animation:bob 3s ease-in-out infinite}
+.label b{display:block;font-family:var(--block);font-weight:400;font-size:.9rem}
+
+/* Why */
+.why{background:linear-gradient(180deg,var(--butter),var(--cream))}
+.feats{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:44px}
+.feat{padding:30px 22px;border-radius:24px;background:rgba(255,255,255,.75)}
+.feat i{font-style:normal;font-size:2.8rem;display:block;margin-bottom:8px;animation:bob 3s ease-in-out infinite}
+.feat h3{font-size:1.2rem;margin-bottom:6px}.feat p{color:var(--muted);font-size:.95rem}
+
+/* Final */
+.final{background:radial-gradient(circle at 50% 0,rgba(246,178,27,.3),transparent 60%),var(--ink);color:var(--cream);text-align:center}
+.final h2{font-size:clamp(2.6rem,9vw,6rem);color:var(--gold);text-shadow:0 5px 0 #5a2f08,0 12px 20px rgba(0,0,0,.5)}
+.final p{opacity:.8;margin:12px 0 26px}
+footer{background:#120803;color:rgba(255,248,231,.65);padding:26px 0;text-align:center;font-size:.9rem}
+
+/* Order panel */
+.panel{position:fixed;top:0;right:0;bottom:0;z-index:70;width:min(100vw,380px);display:flex;flex-direction:column;background:#fff;box-shadow:-10px 0 40px rgba(0,0,0,.3);transform:translateX(105%);transition:transform .25s ease}
+.panel.open{transform:none}
+.ph,.pf{padding:18px 22px}.ph{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}.pf{border-top:1px solid #eee}
+.ph button{border:0;background:none;font-size:1.6rem;line-height:1}
+#items{flex:1;overflow-y:auto;padding:8px 22px}
+.it{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid #f1e8d6}.it small{display:block;color:var(--muted)}
+.q{display:flex;align-items:center;gap:10px}.q button{width:28px;height:28px;border-radius:50%;border:1px solid #ddd;background:var(--cream)}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+.tot{display:flex;justify-content:space-between;font-size:1.2rem;margin-bottom:14px}.pf .btn{width:100%}
+
+/* Sparkles + reveal */
+.sp2{position:fixed;width:10px;height:10px;z-index:90;pointer-events:none;border-radius:2px 50%;background:radial-gradient(circle at 30% 30%,#fff7c9,#F6B21B 60%,#E8890C)}
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .reveal.done{transition:transform .15s ease,box-shadow .2s ease}
+
+@keyframes drop{from{opacity:0;transform:translateY(-130%) rotate(-25deg) scale(.4)}}
+@keyframes shine{0%{background-position:-30% 0,0 0}55%,100%{background-position:130% 0,0 0}}
+@keyframes flow{to{background-position:-200% 0}}
+@keyframes fall{to{transform:translate(var(--dx),115vh) rotate(var(--rot))}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(246,178,27,.65)}70%,100%{box-shadow:0 0 0 24px rgba(246,178,27,0)}}
+@keyframes pop{50%{transform:scale(1.18)}}
+@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.nav nav{display:none}.badge{width:88px;height:88px;font-size:.68rem;right:3%;bottom:3%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rain{display:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="chip" viewBox="0 0 200 160">
+<path d="M20 90C10 50 50 15 100 20c50-10 95 25 82 75-7 40-52 57-92 50-40 5-65-20-70-55z" fill="currentColor"/>
+<path d="M45 88Q100 52 155 88M52 110Q100 78 150 108M70 62Q105 45 140 62" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+<path d="M40 100Q60 140 110 142" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="6" stroke-linecap="round"/>
+</symbol>
+</svg>
+
+<header class="nav">
+<a class="brand" href="#top"><span>LADY E'S</span> Golden Chips</a>
+<nav><a href="#flavours">Flavours</a><a href="#why">Why Lady E's</a><a href="#order">Order</a></nav>
+<button class="cart-btn" id="cartBtn" aria-label="Open your order">Order <b id="count">0</b></button>
+</header>
+
+<section class="hero" id="top">
+<div class="rain" id="rain" aria-hidden="true"></div>
+<div class="hwrap">
+<span class="pill">Machine-sliced &middot; Small-batch &middot; Golden</span>
+<h1 aria-label="Lady E's Golden Chips">
+<span class="l1" aria-hidden="true"><i style="--i:0">L</i><i style="--i:1">A</i><i style="--i:2">D</i><i style="--i:3">Y</i><i class="sp"></i><i style="--i:5">E</i><i style="--i:6">'</i><i style="--i:7">S</i></span>
+<span class="l2" aria-hidden="true">GOLDEN CHIPS</span>
+</h1>
+<p>Fried to a perfect crunch you can hear across the room. One bite and you'll understand why nobody stops at just one.</p>
+<div class="cta"><a class="btn pulse" href="#flavours">Shop the Chips</a><a class="btn ghost" href="#why">Why Lady E's</a></div>
+</div>
+<div class="badge" aria-hidden="true"><div>GOLDEN<br>CRUNCH</div></div>
+</section>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<div class="stats">
+<div class="wrap">
+<div class="reveal"><b><span data-to="100">100</span>%</b><span>Real potatoes</span></div>
+<div class="reveal"><b><span data-to="4">4</span></b><span>Signature flavours</span></div>
+<div class="reveal"><b><span data-to="1">1</span></b><span>Unforgettable crunch</span></div>
+</div>
+</div>
+
+<section id="flavours">
+<div class="wrap center">
+<span class="kicker">The Collection</span>
+<h2 class="title">Pick Your Golden Crunch</h2>
+<p class="lead">Four flavours, one promise: every chip is crisp, golden and made to be shared (or not).</p>
+<div class="grid" id="grid"></div>
+</div>
+</section>
+
+<section class="why" id="why">
+<div class="wrap center">
+<span class="kicker">Why Lady E's</span>
+<h2 class="title">Why Everyone Keeps Reaching for More</h2>
+<div class="feats">
+<div class="feat reveal"><i>&#129364;</i><h3>Real Potatoes</h3><p>Simple, honest ingredients. Just potatoes, golden oil and the right seasoning.</p></div>
+<div class="feat reveal"><i>&#128298;</i><h3>MACHINE-Sliced</h3><p>Cut with care so every chip has the perfect bite and a satisfying snap.</p></div>
+<div class="feat reveal"><i>&#128293;</i><h3>Small-Batch Fried</h3><p>Fried in small batches until golden, then seasoned while still warm.</p></div>
+</div>
+</div>
+</section>
+
+<section class="final" id="order">
+<div class="wrap">
+<h2 class="reveal">HUNGRY YET?</h2>
+<p>Pick your flavours and send your order in seconds.</p>
+<a class="btn pulse" href="#flavours">Order Now</a>
+</div>
+</section>
+
+<footer>&copy; <span id="yr"></span> LADY E'S Golden Chips. Crispy. Golden. Irresistible.</footer>
+
+<aside class="panel" id="panel" aria-hidden="true" aria-label="Your order">
+<div class="ph"><h3>Your order</h3><button id="closeP" aria-label="Close">&times;</button></div>
+<div id="items"></div>
+<div class="pf"><div class="tot"><span>Total</span><b id="total">$0.00</b></div><button class="btn" id="send">Send order on WhatsApp</button></div>
+</aside>
+
+<script>
+(function () {
+  'use strict';
+  // ---- Shop settings: edit these ----
+  var CURRENCY = 'NGN';      // e.g. 'NGN', 'GBP', 'EUR'
+  var WHATSAPP = '08147257776';         // your number with country code, digits only, e.g. '2348012345678'
+  var STORE = "Lady E's Golden Chips";
+  var P = [
+    { id: 1, name:'Queen Selection', desc: ' Peanuts, plantain chips, cup cakes.',   price: 5000, c1: '#F6B21B', c2: '#E8890C', chip: '#FFD66B' },
+    { id: 2, name: 'Royal Bag',       desc: ' chin chin potatoes chips.',      price: 2500, c1: '#E5482F', c2: '#A71F17', chip: '#FF9A5A' },
+    { id: 3, name:'Premium Bag ',   desc: 'Sweet, smoky and totally moreish.', price: 3500, c1: '#9A4A22', c2: '#5B230F', chip: '#E8B067' },
+    { id: 4, name: 'Regular Bag',     desc: 'Fresh, fragrant and addictive.',    price: 2000, c1: '#3E9A57', c2: '#1F6B3A', chip: '#D3E88A' }
+  ];
+
+  var money = new Intl.NumberFormat('en-US', { style: 'currency', currency: CURRENCY });
+  var cart = {};
+  function $(s) { return document.querySelector(s); }
+  function find(id) { return P.filter(function (p) { return p.id === id; })[0]; }
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Products
+  $('#grid').innerHTML = P.map(function (p) {
+    return '<article class="card reveal"><div class="bag" style="--c1:' + p.c1 + ';--c2:' + p.c2 + ';--chip:' + p.chip + '">' +
+      '<div class="label"><small>LADY E\'S</small><svg viewBox="0 0 200 160" aria-hidden="true"><use href="#chip"/></svg><b>GOLDEN CHIPS</b></div></div>' +
+      '<h3>' + p.name + '</h3><p>' + p.desc + '</p><div class="row"><span class="price">' + money.format(p.price) +
+      '</span><button class="btn sm" data-add="' + p.id + '">Add to order</button></div></article>';
+  }).join('');
+
+  // Falling chips in the hero
+  var cols = ['#FFD66B', '#F6B21B', '#FF9A5A', '#FFE9A8'], rain = '';
+  for (var n = 0; n < 16; n++) {
+    rain += '<svg class="rc" viewBox="0 0 200 160" style="left:' + (Math.random() * 96).toFixed(1) + '%;width:' + (28 + Math.random() * 44).toFixed(0) +
+      'px;color:' + cols[n % 4] + ';animation-duration:' + (9 + Math.random() * 12).toFixed(1) + 's;animation-delay:-' + (Math.random() * 20).toFixed(1) +
+      's;--dx:' + (Math.random() * 160 - 80).toFixed(0) + 'px;--rot:' + (Math.random() * 720 - 360).toFixed(0) + 'deg"><use href="#chip"/></svg>';
+  }
+  $('#rain').innerHTML = rain;
+
+  // Marquee
+  $('#mq').textContent = 'CRISPY \u2605 GOLDEN \u2605 IRRESISTIBLE \u2605 '.repeat(8);
+
+  // Sparkles
+  function burst(x, y, count, dist) {
+    if (calm || !Element.prototype.animate) return;
+    for (var i = 0; i < count; i++) {
+      var s = document.createElement('b'); s.className = 'sp2';
+      s.style.left = x + 'px'; s.style.top = y + 'px'; document.body.appendChild(s);
+      var a = Math.random() * 6.28, r = dist * (0.5 + Math.random());
+      s.animate([
+        { transform: 'translate(-50%,-50%) scale(1)', opacity: 1 },
+        { transform: 'translate(' + (Math.cos(a) * r) + 'px,' + (Math.sin(a) * r + dist * 0.6) + 'px) scale(.2) rotate(180deg)', opacity: 0 }
+      ], { duration: 700 + Math.random() * 500, easing: 'cubic-bezier(.2,.8,.3,1)' }).onfinish = (function (el) { return function () { el.remove(); }; })(s);
+    }
+  }
+
+  // Cart
+  function totalOf() { return Object.keys(cart).reduce(function (s, k) { return s + find(+k).price * cart[k]; }, 0); }
+  function render() {
+    var n = 0;
+    var html = Object.keys(cart).map(function (k) {
+      var p = find(+k), q = cart[k]; n += q;
+      return '<div class="it"><div><b>' + p.name + '</b><small>' + money.format(p.price) + ' each</small></div><div class="q">' +
+        '<button data-dec="' + k + '" aria-label="Less">&minus;</button><span>' + q + '</span><button data-inc="' + k + '" aria-label="More">+</button></div></div>';
+    }).join('');
+    $('#items').innerHTML = html || '<p class="empty">Your order is empty. Pick a flavour!</p>';
+    $('#count').textContent = n;
+    $('#total').textContent = money.format(totalOf());
+  }
+  function panel(open) {
+    $('#panel').classList.toggle('open', open);
+    $('#panel').setAttribute('aria-hidden', String(!open));
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-add]'), i = e.target.closest('[data-inc]'), d = e.target.closest('[data-dec]');
+    if (a) {
+      var id = a.dataset.add; cart[id] = (cart[id] || 0) + 1; render();
+      var b = $('#cartBtn'); b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop');
+      var r = a.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2, 18, 90);
+    } else if (i) { cart[i.dataset.inc]++; render(); }
+    else if (d) { var k = d.dataset.dec; if (--cart[k] <= 0) delete cart[k]; render(); }
+  });
+  $('#cartBtn').addEventListener('click', function () { panel(true); });
+  $('#closeP').addEventListener('click', function () { panel(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') panel(false); });
+  $('#send').addEventListener('click', function () {
+    var ids = Object.keys(cart);
+    if (!ids.length) return;
+    if (!WHATSAPP) { alert('Add your WhatsApp number to the WHATSAPP setting in the code to receive orders.'); return; }
+    var lines = ids.map(function (k) { return cart[k] + ' x ' + find(+k).name + ' - ' + money.format(find(+k).price * cart[k]); });
+    var msg = 'Hello ' + STORE + '! I would like to order:\n' + lines.join('\n') + '\nTotal: ' + money.format(totalOf());
+    window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg), '_blank');
+  });
+
+  // 3D tilt on cards + cursor sparkle trail
+  var fine = window.matchMedia && matchMedia('(pointer:fine)').matches, last = 0;
+  document.addEventListener('pointermove', function (e) {
+    var c = e.target.closest && e.target.closest('.card');
+    if (c && !calm) {
+      var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      c.style.transform = 'perspective(700px) rotateY(' + (x * 12) + 'deg) rotateX(' + (-y * 12) + 'deg) translateY(-6px)';
+    }
+    if (fine && e.timeStamp - last > 45) { last = e.timeStamp; burst(e.clientX, e.clientY, 1, 24); }
+  });
+  document.addEventListener('pointerout', function (e) {
+    var c = e.target.closest && e.target.closest('.card');
+    if (c && !c.contains(e.relatedTarget)) c.style.transform = '';
+  });
+
+  // Scroll progress
+  window.addEventListener('scroll', function () {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    $('#bar').style.transform = 'scaleX(' + (h > 0 ? window.scrollY / h : 0) + ')';
+  }, { passive: true });
+
+  // Reveal + count-up numbers
+  function count(el) {
+    var to = +el.dataset.to, t0 = null;
+    el.textContent = '0';
+    (function f(t) { t0 = t0 || t; var p = Math.min((t - t0) / 1300, 1); el.textContent = Math.round(to * p); if (p < 1) requestAnimationFrame(f); })(performance.now());
+  }
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (en) {
+      en.forEach(function (x) {
+        if (!x.isIntersecting) return;
+        var t = x.target; t.classList.add('in'); io.unobserve(t);
+        setTimeout(function () { t.classList.add('done'); }, 800);
+        var num = t.querySelector('[data-to]'); if (num && !calm) count(num);
+      });
+    }, { threshold: 0.15 });
+    els.forEach(function (el) { io.observe(el); });
+  } else { els.forEach(function (el) { el.classList.add('in', 'done'); }); }
+
+  $('#yr').textContent = new Date().getFullYear();
+  render();
+})();
+</script>
+</body>
+</html>
